@@ -161,10 +161,7 @@ hr {
 
 # ---------------- MODEL ----------------
 
-MODEL_PATH = Path(
-    "runs/detect/SafeVision_Results/"
-    "ppe_test-2/weights/best.pt"
-)
+MODEL_PATH = Path("models/best.pt")
 
 @st.cache_resource
 def load_model():
